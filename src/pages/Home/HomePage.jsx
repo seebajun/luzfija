@@ -2,9 +2,11 @@ import Hero from "../../components/Hero/Hero";
 import Sidebar from "../../components/Sidebar/Sidebar";
 import BioCard from "../../components/BioCard/BioCard";
 import PhotoGallery from "../../components/PhotoGallery/PhotoGallery";
+import YouTubeEmbed from "../../components/YouTubeEmbed/YouTubeEmbed";
 import gifNow01 from "../../assets/GIF/gif_now01.gif";
 import gifCool01 from "../../assets/GIF/gif_cool01.gif";
 import gifCool02 from "../../assets/GIF/gif_cool02.gif";
+import gifCool04 from "../../assets/GIF/gif_cool04.gif";
 import gifFfix01 from "../../assets/GIF/gif_ffix01.gif";
 import gifKof01 from "../../assets/GIF/gif_kof01.gif";
 import gifNew05 from "../../assets/GIF/gif_new05.gif";
@@ -54,10 +56,23 @@ function HomePage() {
           </BioCard>
 
           <BioCard
+            id="vespucio-lyric-video"
+            title="Vespucio — Lyric Video"
+            gif={gifCool04}
+            gifAlign="right"
+            media={
+              <YouTubeEmbed
+                videoId="t-QoXzHErFM"
+                title="Luzfija — Vespucio (Lyric Video)"
+              />
+            }
+          />
+
+          <BioCard
             title="Vespucio"
             dropcapLetter="V"
             gif={gifCool02}
-            gifAlign="right"
+            gifAlign="left"
           >
             espucio es el regreso de LuzFija tras años de su EP debut editado en
             2021. El sencillo refleja una evolución tanto sonora como lírica:
@@ -101,7 +116,12 @@ function HomePage() {
             />
           </BioCard>
 
-          <BioCard title="BIOGRAFÍA" dropcapLetter="L" gif={gifCool01}>
+          <BioCard
+            title="BIOGRAFÍA"
+            dropcapLetter="L"
+            gif={gifCool01}
+            gifAlign="right"
+          >
             uzfija se forma en 2020 en la comuna de La Florida, Santiago, a
             partir de la amistad forjada entre cuatro compañeros de trabajo del
             rubro del retail.

@@ -28,9 +28,31 @@
   cursor: pointer;
 }
 
+.bio-card-static {
+  cursor: default;
+}
+
+.bio-card-static .yt-embed-box {
+  margin-bottom: 0;
+}
+
 .bio-card:hover {
   border-color: #ff66ff;
   box-shadow: 0 0 20px rgba(255, 102, 255, 0.4);
+}
+
+.bio-meta {
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: cyan;
+  text-shadow: 0 0 8px cyan;
+  margin: -0.5rem 0 0.85rem;
+}
+
+.bio-media {
+  cursor: default;
 }
 
 .bio-text {

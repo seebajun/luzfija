@@ -52,6 +52,18 @@ function MusicPlayer() {
     if (audioRef.current) audioRef.current.volume = volumeRef.current;
   }, []);
 
+  useEffect(() => {
+    const handleExternalPause = () => {
+      if (audioRef.current && !audioRef.current.paused) {
+        audioRef.current.pause();
+        setIsPlaying(false);
+      }
+    };
+    window.addEventListener("luzfija:pause-audio", handleExternalPause);
+    return () =>
+      window.removeEventListener("luzfija:pause-audio", handleExternalPause);
+  }, []);
+
   const selectTrack = (nextIndex) => {
     const next = (nextIndex + TRACKS.length) % TRACKS.length;
     if (next === trackIndex) return;

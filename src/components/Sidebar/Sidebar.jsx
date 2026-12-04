@@ -59,6 +59,29 @@ function Sidebar() {
               loading="lazy"
               decoding="async"
             />
+            Lyric Video de "Vespucio" disponible en{" "}
+            <a
+              href="https://www.youtube.com/watch?v=t-QoXzHErFM"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="banda-item-link"
+            >
+              YouTube
+            </a>
+            .
+          </p>
+        </div>
+
+        <div className="news-item">
+          <span className="news-date">xx.xx.2026</span>
+          <p>
+            <img
+              className="news-star-gif"
+              src={gifStar01}
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
             Nuevo Single "Vespucio" disponible en todas las plataformas.
           </p>
         </div>
