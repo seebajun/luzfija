@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
-import vespucioMp3 from "../../assets/mp3/01 - Vespucio.mp3";
-import pactoMp3 from "../../assets/mp3/02 - Pacto.mp3";
+import vespucioMp3 from "../../assets/mp3/reproductor/01 - Vespucio.mp3";
+import pactoMp3 from "../../assets/mp3/reproductor/04 - Pacto.mp3";
 import gifReproductor01 from "../../assets/GIF/gif_reproductor01.gif";
 import gifReproductor02 from "../../assets/GIF/gif_reproductor02.gif";
 import gifReproductor03 from "../../assets/GIF/gif_reproductor03.gif";
@@ -12,13 +12,38 @@ const TRACKS = [
   {
     id: "vespucio",
     label: "VESPUCIO",
-    title: "LUZ FIJA — VESPUCIO",
+    title: "LUZFIJA — VESPUCIO",
     src: vespucioMp3,
   },
-  { id: "pacto", label: "PACTO", title: "LUZ FIJA — PACTO", src: pactoMp3 },
+  {
+    id: "otra-ciudad",
+    label: "OTRA CIUDAD",
+    title: "LUZFIJA — OTRA CIUDAD",
+    disabled: true,
+  },
+  {
+    id: "serotonina",
+    label: "SEROTONINA",
+    title: "LUZFIJA — SEROTONINA",
+    disabled: true,
+  },
+  {
+    id: "pacto",
+    label: "PACTO",
+    title: "LUZFIJA — PACTO",
+    src: pactoMp3,
+  },
+  {
+    id: "morir-tan-lento",
+    label: "MORIR TAN LENTO",
+    title: "LUZFIJA — MORIR TAN LENTO",
+    disabled: true,
+  },
 ];
 
-const DEFAULT_TRACK_INDEX = TRACKS.findIndex((t) => t.id === "pacto");
+const DEFAULT_TRACK_INDEX = TRACKS.findIndex(
+  (t) => t.id === "pacto" && !t.disabled,
+);
 
 function MusicPlayer() {
   const [trackIndex, setTrackIndex] = useState(
@@ -66,11 +91,22 @@ function MusicPlayer() {
 
   const selectTrack = (nextIndex) => {
     const next = (nextIndex + TRACKS.length) % TRACKS.length;
-    if (next === trackIndex) return;
+    if (TRACKS[next]?.disabled || next === trackIndex) return;
     keepPlayingRef.current = isPlaying;
     setCurrentTime(0);
     setDuration(0);
     setTrackIndex(next);
+  };
+
+  const stepTrack = (direction) => {
+    for (let offset = 1; offset < TRACKS.length; offset += 1) {
+      const candidate =
+        (trackIndex + direction * offset + TRACKS.length) % TRACKS.length;
+      if (!TRACKS[candidate].disabled) {
+        selectTrack(candidate);
+        return;
+      }
+    }
   };
 
   const togglePlay = () => {
@@ -127,19 +163,21 @@ function MusicPlayer() {
         onEnded={() => setIsPlaying(false)}
       />
       <div className="winamp-player">
-        <img className="winamp-gif winamp-gif-left" src={gifReproductor01} alt="" />
-        <img className="winamp-gif winamp-gif-left-center" src={gifReproductor02} alt="" />
-        <img className="winamp-gif winamp-gif-center" src={gifReproductor03} alt="" />
-        <img className="winamp-gif winamp-gif-right-center" src={gifReproductor04} alt="" />
-        <img className="winamp-gif winamp-gif-right" src={gifReproductor05} alt="" />
+        <img className="winamp-gif winamp-gif-left" src={gifReproductor01} alt="" width={45} height={50} />
+        <img className="winamp-gif winamp-gif-left-center" src={gifReproductor02} alt="" width={70} height={54} />
+        <img className="winamp-gif winamp-gif-center" src={gifReproductor03} alt="" width={84} height={70} />
+        <img className="winamp-gif winamp-gif-right-center" src={gifReproductor04} alt="" width={50} height={44} />
+        <img className="winamp-gif winamp-gif-right" src={gifReproductor05} alt="" width={75} height={50} />
         <div className="wa-playlist">
           {TRACKS.map((t, i) => (
             <button
               key={t.id}
               type="button"
-              className={`wa-track${i === trackIndex ? " active" : ""}`}
+              className={`wa-track${i === trackIndex ? " active" : ""}${t.disabled ? " locked" : ""}`}
               onClick={() => selectTrack(i)}
-              aria-pressed={i === trackIndex}
+              disabled={Boolean(t.disabled)}
+              aria-pressed={t.disabled ? undefined : i === trackIndex}
+              title={t.disabled ? "Próximamente" : undefined}
             >
               {String(i + 1).padStart(2, "0")} {t.label}
             </button>
@@ -163,17 +201,21 @@ function MusicPlayer() {
           <div className="wa-btns">
             <button
               className="wa-btn"
-              onClick={() => selectTrack(trackIndex - 1)}
+              onClick={() => stepTrack(-1)}
               aria-label="Canción anterior"
             >
               ⏮
             </button>
-            <button className="wa-btn wa-play" onClick={togglePlay}>
+            <button
+              className="wa-btn wa-play"
+              onClick={togglePlay}
+              aria-label={isPlaying ? "Pausar" : "Reproducir"}
+            >
               {isPlaying ? "⏸" : "▶"}
             </button>
             <button
               className="wa-btn"
-              onClick={() => selectTrack(trackIndex + 1)}
+              onClick={() => stepTrack(1)}
               aria-label="Canción siguiente"
             >
               ⏭
@@ -186,6 +228,7 @@ function MusicPlayer() {
               step="0.05"
               value={volume}
               onChange={handleVolChange}
+              aria-label="Volumen"
               className="wa-volume-slider"
             />
           </div>

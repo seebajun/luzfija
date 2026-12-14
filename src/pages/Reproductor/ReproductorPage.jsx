@@ -36,6 +36,13 @@ function ReproductorPage() {
 
   return (
     <div className="y2k-container reproductor-page">
+      <div className="winamp-stage">
+        <WebampPlayer
+          skinUrl={activeSkin.url}
+          onSkinError={handleWebampError}
+        />
+      </div>
+
       <section className="skin-bar" aria-label="Selector de skins de Winamp">
         <div className="skin-bar-header">
           <span className="skin-bar-title">✦ WINAMP SKINS</span>
@@ -57,13 +64,6 @@ function ReproductorPage() {
 
         {skinFeedback && <p className="skin-feedback">{skinFeedback}</p>}
       </section>
-
-      <div className="winamp-stage">
-        <WebampPlayer
-          skinUrl={activeSkin.url}
-          onSkinError={handleWebampError}
-        />
-      </div>
     </div>
   );
 }

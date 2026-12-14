@@ -19,7 +19,13 @@ function Header() {
     <header className={`y2k-header${scrolled ? " scrolled" : ""}`}>
       <div className="band-name">
         <Link to="/" className="band-link">
-          <img src={logoFull} alt="Luz Fija" className="header-logo" />
+          <img
+            src={logoFull}
+            alt="LuzFija"
+            width={475}
+            height={192}
+            className="header-logo"
+          />
         </Link>
         <p className="single-title">「 PACTO 」</p>
       </div>

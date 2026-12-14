@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./src/assets/logo/Luzfija_Logo.webp" alt="Luz Fija" width="320">
+  <img src="./src/assets/logo/Luzfija_Logo.webp" alt="LuzFija" width="320">
 </p>
 
 ![Website](https://img.shields.io/website?url=https://www.luzfija.com)
@@ -7,7 +7,7 @@
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite)
 
-> Sitio web oficial de la banda **Luz Fija**. Booking, portafolio, fechas y lanzamiento del EP "Vespucio".
+> Sitio web oficial de la banda **LuzFija**. Booking, portafolio, fechas y lanzamiento del EP "Vespucio".
 
 🔗 **Visita la web en:** [www.luzfija.com](https://www.luzfija.com)
 

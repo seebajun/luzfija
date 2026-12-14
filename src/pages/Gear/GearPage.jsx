@@ -14,6 +14,8 @@ const members = [
     name: "Ariel",
     role: "Voz / Guitarra / Sintes / Secuencias",
     gif: gifCloud01,
+    gifWidth: 40,
+    gifHeight: 45,
     gifPos: "left",
   },
   {
@@ -21,6 +23,8 @@ const members = [
     name: "Gonzalo",
     role: "Sintetizadores",
     gif: gifCloud02,
+    gifWidth: 50,
+    gifHeight: 50,
     gifPos: "center",
   },
   {
@@ -28,6 +32,8 @@ const members = [
     name: "Guillermo",
     role: "Guitarra",
     gif: gifCloud03,
+    gifWidth: 40,
+    gifHeight: 40,
     gifPos: "right",
   },
   {
@@ -35,6 +41,8 @@ const members = [
     name: "Monitoreo",
     role: "Monitoreo",
     gif: gifCloud05,
+    gifWidth: 40,
+    gifHeight: 40,
     gifPos: "left",
   },
 ];
@@ -49,13 +57,23 @@ function GearPage() {
           className="gear-hero-gif gear-hero-gif-left"
           src={gifAnime01}
           alt=""
+          width={108}
+          height={54}
         />
         <img
           className="gear-hero-gif gear-hero-gif-right"
           src={gifAnime02}
           alt=""
+          width={120}
+          height={90}
         />
-        <img className="gear-hero-gif-center" src={gifCool04} alt="" />
+        <img
+          className="gear-hero-gif-center"
+          src={gifCool04}
+          alt=""
+          width={112}
+          height={80}
+        />
         <h1 className="glitch-text" data-text="GEAR PARA NERDS">
           GEAR PARA NERDS
         </h1>
@@ -73,12 +91,14 @@ function GearPage() {
               className={`gear-card-gif gear-card-gif-${member.gifPos}`}
               src={member.gif}
               alt=""
+              width={member.gifWidth}
+              height={member.gifHeight}
             />
             <div className="gear-card-image">
               <span className="gear-card-placeholder">📸</span>
             </div>
             <div className="gear-card-info">
-              <h3 className="gear-card-name">{member.name}</h3>
+              <h2 className="gear-card-name">{member.name}</h2>
               <span className="gear-card-role">{member.role}</span>
             </div>
             <div className="gear-card-arrow">▶</div>

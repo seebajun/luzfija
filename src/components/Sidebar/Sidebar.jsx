@@ -19,16 +19,18 @@ function Sidebar() {
     <aside className="sidebar">
       <div className="news-card news-card-noticias">
         <div className="news-goldensun">
-          <img src={gifGoldensun01} alt="" loading="lazy" decoding="async" />
-          <img src={gifGoldensun02} alt="" loading="lazy" decoding="async" />
-          <img src={gifGoldensun03} alt="" loading="lazy" decoding="async" />
-          <img src={gifGoldensun04} alt="" loading="lazy" decoding="async" />
+          <img src={gifGoldensun01} alt="" width={59} height={60} loading="lazy" decoding="async" />
+          <img src={gifGoldensun02} alt="" width={56} height={61} loading="lazy" decoding="async" />
+          <img src={gifGoldensun03} alt="" width={64} height={64} loading="lazy" decoding="async" />
+          <img src={gifGoldensun04} alt="" width={64} height={64} loading="lazy" decoding="async" />
         </div>
         <h3 className="section-title cyan">
           <img
             className="news-title-gif"
             src={gifNew05}
             alt=""
+            width={85}
+            height={50}
             loading="lazy"
             decoding="async"
           />
@@ -42,6 +44,8 @@ function Sidebar() {
               className="news-star-gif"
               src={gifStar01}
               alt=""
+              width={24}
+              height={24}
               loading="lazy"
               decoding="async"
             />
@@ -56,6 +60,8 @@ function Sidebar() {
               className="news-star-gif"
               src={gifStar01}
               alt=""
+              width={24}
+              height={24}
               loading="lazy"
               decoding="async"
             />
@@ -79,6 +85,8 @@ function Sidebar() {
               className="news-star-gif"
               src={gifStar01}
               alt=""
+              width={24}
+              height={24}
               loading="lazy"
               decoding="async"
             />
@@ -93,6 +101,8 @@ function Sidebar() {
               className="news-star-gif"
               src={gifStar01}
               alt=""
+              width={24}
+              height={24}
               loading="lazy"
               decoding="async"
             />
@@ -111,6 +121,8 @@ function Sidebar() {
           className="discography-gif"
           src={gifCool03}
           alt=""
+          width={39}
+          height={39}
           loading="lazy"
           decoding="async"
         />
@@ -119,6 +131,8 @@ function Sidebar() {
             className="discografia-title-gif"
             src={gifDiscografia01}
             alt=""
+            width={40}
+            height={40}
             loading="lazy"
             decoding="async"
           />
@@ -130,6 +144,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifNote01}
               alt=""
+              width={20}
+              height={29}
               loading="lazy"
               decoding="async"
             />
@@ -141,6 +157,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifNote01}
               alt=""
+              width={20}
+              height={29}
               loading="lazy"
               decoding="async"
             />
@@ -151,6 +169,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifNote01}
               alt=""
+              width={20}
+              height={29}
               loading="lazy"
               decoding="async"
             />
@@ -161,6 +181,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifNote01}
               alt=""
+              width={20}
+              height={29}
               loading="lazy"
               decoding="async"
             />
@@ -175,6 +197,8 @@ function Sidebar() {
             className="banda-title-gif"
             src={gifBand05}
             alt=""
+            width={48}
+            height={48}
             loading="lazy"
             decoding="async"
           />
@@ -186,6 +210,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifBand01}
               alt=""
+              width={50}
+              height={46}
               loading="lazy"
               decoding="async"
             />
@@ -196,6 +222,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifBand02}
               alt=""
+              width={48}
+              height={48}
               loading="lazy"
               decoding="async"
             />
@@ -206,6 +234,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifBand03}
               alt=""
+              width={50}
+              height={46}
               loading="lazy"
               decoding="async"
             />
@@ -216,6 +246,8 @@ function Sidebar() {
               className="discografia-note-gif"
               src={gifRodo}
               alt=""
+              width={50}
+              height={50}
               loading="lazy"
               decoding="async"
             />

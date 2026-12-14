@@ -29,7 +29,9 @@
 
 .hero-image {
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 56%;
   display: block;
   filter: contrast(1.2) saturate(1.3) brightness(1.05);
   mix-blend-mode: normal;
@@ -40,19 +42,13 @@
   top: 8px;
   left: 50%;
   transform: translateX(-50%);
-  height: 32px;
-  width: auto;
+  width: 604px;
   max-width: 100%;
+  height: auto;
   image-rendering: pixelated;
   image-rendering: crisp-edges;
   pointer-events: none;
   z-index: 5;
-}
-
-@media (max-width: 768px) {
-  .hero-gif {
-    height: 24px;
-  }
 }
 
 .hero-glitch-overlay {

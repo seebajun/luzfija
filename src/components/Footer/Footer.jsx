@@ -6,7 +6,7 @@ function Footer() {
       <div className="footer-content">
         <div className="footer-copyright">
           <span>
-            © 2021-{new Date().getFullYear()} LUZ FIJA ✧ TODOS LOS DERECHOS
+            © 2021-{new Date().getFullYear()} LUZFIJA ✧ TODOS LOS DERECHOS
             RESERVADOS ✧ @__Sebajun
           </span>
         </div>

@@ -1,23 +1,47 @@
-const mp3Modules = import.meta.glob("../assets/mp3/*.mp3", {
+const mp3Modules = import.meta.glob("../assets/mp3/reproductor/*.mp3", {
   eager: true,
   import: "default",
 });
 
 // Metadatos opcionales por archivo (sin extension) o id slug.
-// Cualquier .mp3 nuevo que agregues en src/assets/mp3/ aparecera automaticamente.
+// Cualquier .mp3 nuevo que agregues en src/assets/mp3/reproductor/ aparecera automaticamente en /reproductor.
 const TRACK_METADATA = {
   vespucio: {
     name: "Vespucio",
-    artist: "Luz Fija",
-    album: "Single",
+    artist: "LuzFija",
+    album: "Vespucio EP",
+    year: "2026",
+    kbps: 320,
+    khz: 44,
+  },
+  "otra-ciudad": {
+    name: "Otra Ciudad",
+    artist: "LuzFija",
+    album: "Vespucio EP",
+    year: "2026",
+    kbps: 320,
+    khz: 44,
+  },
+  serotonina: {
+    name: "Serotonina",
+    artist: "LuzFija",
+    album: "Vespucio EP",
     year: "2026",
     kbps: 320,
     khz: 44,
   },
   pacto: {
     name: "Pacto",
-    artist: "Luz Fija",
-    album: "Single",
+    artist: "LuzFija",
+    album: "Vespucio EP",
+    year: "2026",
+    kbps: 320,
+    khz: 44,
+  },
+  "morir-tan-lento": {
+    name: "Morir tan lento",
+    artist: "LuzFija",
+    album: "Vespucio EP",
     year: "2026",
     kbps: 320,
     khz: 44,
@@ -54,7 +78,7 @@ export const TRACKS = Object.entries(mp3Modules)
     const id = slugify(rawName);
     const meta = TRACK_METADATA[id] || {};
     const name = meta.name || rawName;
-    const artist = meta.artist || "Luz Fija";
+    const artist = meta.artist || "LuzFija";
 
     return {
       id,

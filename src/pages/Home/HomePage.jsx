@@ -176,6 +176,8 @@ function HomePage() {
                 src={gifNow01}
                 className="gif-now"
                 alt=""
+                width={40}
+                height={40}
                 loading="lazy"
                 decoding="async"
               />
@@ -184,6 +186,8 @@ function HomePage() {
                 src={gifNow01}
                 className="gif-now"
                 alt=""
+                width={40}
+                height={40}
                 loading="lazy"
                 decoding="async"
               />

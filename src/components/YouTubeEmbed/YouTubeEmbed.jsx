@@ -48,12 +48,14 @@ function YouTubeEmbed({ videoId, title }) {
             type="button"
             className="yt-embed-facade"
             onClick={handlePlay}
-            aria-label={`Reproducir ${title}`}
+            aria-label={`PLAY // YOUTUBE — ${title}`}
           >
             <img
               className="yt-embed-thumb"
               src={thumbSrc}
               alt={title}
+              width={1280}
+              height={720}
               loading="lazy"
               decoding="async"
               onLoad={handleThumbLoad}

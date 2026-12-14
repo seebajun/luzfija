@@ -45,6 +45,20 @@
   box-shadow: 0 0 6px #00ff41;
 }
 
+.wa-track:disabled,
+.wa-track.locked {
+  background: #141414;
+  border: 1px dashed #3d6346;
+  color: #5c7d64;
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.wa-track:disabled:hover,
+.wa-track.locked:hover {
+  background: #141414;
+}
+
 .wa-led {
   display: flex;
   align-items: center;

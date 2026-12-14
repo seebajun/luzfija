@@ -12,12 +12,20 @@ function Hero() {
           src={photoPacto03Hero1080}
           srcSet={`${photoPacto03Hero480} 480w, ${photoPacto03Hero664} 664w, ${photoPacto03Hero1080} 1080w`}
           sizes="(min-width: 1200px) 1080px, 100vw"
-          alt="Luz Fija - Pacto"
+          alt="LuzFija - Pacto"
+          width={1080}
+          height={810}
           className="hero-image"
           fetchPriority="high"
         />
         <div className="hero-glitch-overlay"></div>
-        <img className="hero-gif" src={gifNav01} alt="" />
+        <img
+          className="hero-gif"
+          src={gifNav01}
+          alt=""
+          width={604}
+          height={32}
+        />
       </div>
     </section>
   );
