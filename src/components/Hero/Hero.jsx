@@ -14,7 +14,7 @@ function Hero() {
           sizes="(min-width: 1200px) 1080px, 100vw"
           alt="LuzFija - Pacto"
           width={1080}
-          height={810}
+          height={608}
           className="hero-image"
           fetchPriority="high"
         />
