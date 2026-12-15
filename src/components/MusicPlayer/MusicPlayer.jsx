@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
-import vespucioMp3 from "../../assets/mp3/reproductor/01 - Vespucio.mp3";
-import pactoMp3 from "../../assets/mp3/reproductor/04 - Pacto.mp3";
+import vespucioMp3 from "../../assets/mp3/01 Vespucio.mp3";
+import pactoMp3 from "../../assets/mp3/04 Pacto.mp3";
 import gifReproductor01 from "../../assets/GIF/gif_reproductor01.gif";
 import gifReproductor02 from "../../assets/GIF/gif_reproductor02.gif";
 import gifReproductor03 from "../../assets/GIF/gif_reproductor03.gif";
