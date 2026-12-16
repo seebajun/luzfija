@@ -1,4 +1,4 @@
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect } from "react";
 import { SKINS, DEFAULT_SKIN_ID } from "../../data/skins";
 import WebampPlayer from "./WebampPlayer";
 import { trackEvent } from "../../utils/analytics";
@@ -17,6 +17,16 @@ function ReproductorPage() {
     return DEFAULT_SKIN_ID;
   });
   const [skinFeedback, setSkinFeedback] = useState("");
+
+  useEffect(() => {
+    const meta = document.createElement("meta");
+    meta.name = "robots";
+    meta.content = "noindex, nofollow";
+    document.head.appendChild(meta);
+    return () => {
+      document.head.removeChild(meta);
+    };
+  }, []);
 
   const activeSkin =
     SKINS.find((s) => s.id === activeSkinId) || SKINS[0];
