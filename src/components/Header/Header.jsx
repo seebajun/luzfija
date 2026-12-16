@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import logoFull from "../../assets/logo/Luzfija_Logo.webp";
+import { trackEvent } from "../../utils/analytics";
 import "./Header.css";
 
 function Header() {
@@ -43,24 +44,36 @@ function Header() {
         <a
           href="https://www.instagram.com/luz.fija/"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
+          title="Instagram oficial de LuzFija (@luz.fija)"
           className="nav-btn instagram"
+          onClick={() =>
+            trackEvent("click_social", { network: "instagram", location: "header" })
+          }
         >
           INSTA
         </a>
         <a
           href="https://www.youtube.com/@luzfija"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
+          title="YouTube oficial de LuzFija (@luzfija)"
           className="nav-btn youtube"
+          onClick={() =>
+            trackEvent("click_social", { network: "youtube", location: "header" })
+          }
         >
           YT
         </a>
         <a
-          href="https://open.spotify.com/intl-es/artist/6ZfDBdI1pxX9WDPW4ClMx9"
+          href="https://open.spotify.com/artist/6ZfDBdI1pxX9WDPW4ClMx9"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
+          title="Spotify oficial de LuzFija"
           className="nav-btn spotify"
+          onClick={() =>
+            trackEvent("click_social", { network: "spotify", location: "header" })
+          }
         >
           SPF
         </a>

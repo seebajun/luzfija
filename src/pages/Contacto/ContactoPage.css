@@ -54,6 +54,15 @@
   text-shadow: 0 0 10px #00ff41;
 }
 
+.contacto-email-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contacto-email-link:hover {
+  text-decoration: underline;
+}
+
 .contacto-gif {
   display: block;
   height: 3rem;

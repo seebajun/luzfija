@@ -38,14 +38,22 @@ function ContactoPage() {
             <a
               href="https://www.instagram.com/luz.fija/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="contacto-link"
             >
               @luz.fija
             </a>{" "}
             o por correo electrónico.
           </p>
-          <p className="contacto-email">📧 luzfija.contacto@gmail.com</p>
+          <p className="contacto-email">
+            📧{" "}
+            <a
+              href="mailto:luzfija.contacto@gmail.com"
+              className="contacto-email-link"
+            >
+              luzfija.contacto@gmail.com
+            </a>
+          </p>
           <div className="contacto-gif-row">
             <img className="contacto-gif" src={gifWawa01} alt="" />
             <img className="contacto-gif" src={gofEva01} alt="" />
