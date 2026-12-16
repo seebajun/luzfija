@@ -6,17 +6,22 @@ import GlitchPixels from "./components/GlitchPixels/GlitchPixels";
 import Header from "./components/Header/Header";
 import MusicPlayer from "./components/MusicPlayer/MusicPlayer";
 import Footer from "./components/Footer/Footer";
+import { trackPageView } from "./utils/analytics";
 
 import Fondo03 from "./assets/fondos/Fondo03.webp";
 import Fondo03Mobile from "./assets/fondos/Fondo03_480.webp";
 
 function App() {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   const isReproductorPage = pathname.replace(/\/+$/, "") === "/reproductor";
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
+
+  useEffect(() => {
+    trackPageView(`${pathname}${search}`);
+  }, [pathname, search]);
 
   useEffect(() => {
     document.body.classList.toggle("no-bottom-player", isReproductorPage);

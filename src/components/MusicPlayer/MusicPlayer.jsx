@@ -6,6 +6,7 @@ import gifReproductor02 from "../../assets/GIF/gif_reproductor02.gif";
 import gifReproductor03 from "../../assets/GIF/gif_reproductor03.gif";
 import gifReproductor04 from "../../assets/GIF/gif_reproductor04.gif";
 import gifReproductor05 from "../../assets/GIF/gif_reproductor05.gif";
+import { trackEvent } from "../../utils/analytics";
 import "./MusicPlayer.css";
 
 const TRACKS = [
@@ -115,6 +116,11 @@ function MusicPlayer() {
     } else {
       audioRef.current.volume = volumeRef.current;
       audioRef.current.play();
+      trackEvent("play_track", {
+        track_id: track.id,
+        track_name: track.label,
+        player: "bottom_bar",
+      });
     }
     setIsPlaying(!isPlaying);
   };

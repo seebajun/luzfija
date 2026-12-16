@@ -9,6 +9,18 @@
       content="Sitio web oficial de LuzFija. Postpunk, shoegaze, cold wave y electrónica desde Santiago de Chile. Escucha Vespucio, Pacto, fotos, fechas y equipo."
     />
     <title>Luz artificial (づ￣ ³￣)づ</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2LTRMBNJ3B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      if (location.hostname !== "localhost" && location.hostname !== "127.0.0.1") {
+        gtag("js", new Date());
+        gtag("config", "G-2LTRMBNJ3B", { send_page_view: false });
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

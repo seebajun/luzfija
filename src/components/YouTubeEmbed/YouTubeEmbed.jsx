@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { trackEvent } from "../../utils/analytics";
 import "./YouTubeEmbed.css";
 
 function YouTubeEmbed({ videoId, title }) {
@@ -26,6 +27,10 @@ function YouTubeEmbed({ videoId, title }) {
   const handlePlay = (e) => {
     e.stopPropagation();
     window.dispatchEvent(new Event("luzfija:pause-audio"));
+    trackEvent("play_youtube", {
+      video_id: videoId,
+      video_title: title,
+    });
     setIsLoaded(true);
   };
 

@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { SKINS, DEFAULT_SKIN_ID } from "../../data/skins";
 import WebampPlayer from "./WebampPlayer";
+import { trackEvent } from "../../utils/analytics";
 import "./ReproductorPage.css";
 
 const STORAGE_KEY = "luzfija-winamp-skin";
@@ -23,6 +24,10 @@ function ReproductorPage() {
   const handleSelectSkin = (skin) => {
     setSkinFeedback("");
     setActiveSkinId(skin.id);
+    trackEvent("select_winamp_skin", {
+      skin_id: skin.id,
+      skin_name: skin.name,
+    });
     try {
       localStorage.setItem(STORAGE_KEY, skin.id);
     } catch {
