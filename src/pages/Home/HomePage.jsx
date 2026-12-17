@@ -96,7 +96,7 @@ function HomePage() {
             gif={gifHide01}
             gifAlign="left"
           >
-            Pacto es el segundo adelanto del próximo EP de Luzfija, una canción
+            acto es el segundo adelanto del próximo EP de Luzfija, una canción
             que despliega su faceta más frenética, combinando la intensidad del
             Postpunk con una marcada exploración electrónica, donde los recursos
             de manipulación glitch dialogan con guitarras distorsionadas,
