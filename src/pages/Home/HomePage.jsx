@@ -8,6 +8,8 @@ import gifCool01 from "../../assets/GIF/gif_cool01.gif";
 import gifCool02 from "../../assets/GIF/gif_cool02.gif";
 import gifCool04 from "../../assets/GIF/gif_cool04.gif";
 import gifFfix01 from "../../assets/GIF/gif_ffix01.gif";
+import gifHide01 from "../../assets/GIF/gif_hide01.gif";
+import gifHozmartillo01 from "../../assets/GIF/gif_hozmartillo01.gif";
 import gifKof01 from "../../assets/GIF/gif_kof01.gif";
 import gifNew05 from "../../assets/GIF/gif_new05.gif";
 import gifStar01 from "../../assets/GIF/gif_star01.gif";
@@ -23,9 +25,75 @@ function HomePage() {
 
         <main className="main-content">
           <BioCard
+            id="pacto-video"
+            title="Pacto Lyric Video"
+            gif={gifNew05}
+            gifAlign="right"
+            media={
+              <YouTubeEmbed
+                videoId="REYnSXSzzoM"
+                title="LuzFija - Pacto (Lyric Video)"
+              />
+            }
+          >
+            <em>«¿Recuerdas la palabra que juntos escondimos?»</em>
+            <br />
+            <br />
+            Inspirada en el poema «La palabra», de la poeta chilena Stella Díaz
+            Varín, “Pacto” recoge la historia de un secreto compartido durante
+            la infancia: una palabra escondida que permanece suspendida entre la
+            memoria y el olvido.
+            <br />
+            <br />
+            Mientras el poema recorre una búsqueda obsesiva que termina en
+            frustración, la canción transforma ese conflicto en una petición
+            insistente: no olvidar aquello que alguna vez compartimos.
+            <br />
+            <br />
+            Una reflexión sobre la memoria, la pérdida y el inexorable paso del
+            tiempo, llevada a una sonoridad rumiante y abrasiva, donde la
+            intensidad Postpunk y la exploración electrónica de sintetizadores y
+            glitches acompañan la urgencia de una búsqueda que parece no
+            terminar.
+            <br />
+            <br />
+            “Pacto” no intenta resolver el misterio del poema. Al contrario,
+            conserva su incertidumbre y la transforma en una experiencia sonora
+            de insistencia, ansiedad y resistencia. En cambio, deja abierta esa
+            búsqueda: todavía existe alguien a quien pedirle que no la olvide,
+            bajo un manto sonoro de beat constante, elementos sintéticos de
+            repetición y degradación bitrate.
+            <br />
+            <br />
+            <strong>El tiempo no es neutral.</strong>
+            <br />
+            <br />
+            Al igual que en su primer sencillo de adelanto (“Vespucio”) ambas
+            canciones comparten un nexo: El tiempo. Dos aproximaciones desde
+            distintos prismas a un mismo conflicto, donde la sensación de que
+            este transcurre mientras algo de nosotros queda atrapado en otro
+            lugar. El tiempo no es neutral.
+            <br />
+            <br />
+            <em>‘A pesar, que pasen las lluvias.’</em>
+            <br />
+            “Pacto”, segundo adelanto del próximo EP de Luzfija disponible en
+            plataformas.
+            <img
+              className="expanded-gif"
+              src={gifHozmartillo01}
+              alt=""
+              width={100}
+              height={81}
+              loading="lazy"
+              decoding="async"
+            />
+          </BioCard>
+
+          <BioCard
             title="Pacto"
             dropcapLetter="P"
-            gif={gifNew05}
+            gif={gifHide01}
             gifAlign="left"
           >
             Pacto es el segundo adelanto del próximo EP de Luzfija, una canción
@@ -57,13 +125,13 @@ function HomePage() {
 
           <BioCard
             id="vespucio-lyric-video"
-            title="Vespucio — Lyric Video"
+            title="Vespucio Lyric Video"
             gif={gifCool04}
             gifAlign="right"
             media={
               <YouTubeEmbed
                 videoId="t-QoXzHErFM"
-                title="Luzfija — Vespucio (Lyric Video)"
+                title="LuzFija - Vespucio (Lyric Video)"
               />
             }
           />
